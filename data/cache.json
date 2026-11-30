@@ -1455,8 +1455,8 @@
           "away": "C.D. Jai Alai-Bolívar \"D\"",
           "home_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506446_Imagen1.png",
           "away_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506447_mCxjgD4a_400x400_removebg_preview.png",
-          "date": "2026-12-13",
-          "time": null,
+          "date": "2026-12-12",
+          "time": "10:45",
           "venue": "C.M. Vicente del Bosque de Salamanca 1.1",
           "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3704"
         },
@@ -1972,5 +1972,5 @@
     }
   ],
   "source_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCompeticiones_Grupo?&cod_primaria=1000123&codequipo=22910498&codgrupo=24219190",
-  "updated_at": "2026-11-30T01:53:47+00:00"
+  "updated_at": "2026-11-30T23:55:09+00:00"
 }
