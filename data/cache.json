@@ -1417,12 +1417,12 @@
           "home_retired": false,
           "away_retired": false,
           "date": "2026-12-13",
-          "time": null,
+          "time": "11:00",
           "home_goals": null,
           "away_goals": null,
           "outcome": null,
-          "venue": "C.M. Toñete 1.1",
-          "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3698",
+          "venue": "C.M. Toñete 1.2",
+          "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3699",
           "home_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074511855_00100_0074506435_160956777_246167743881050_2272008055518717548_n_removebg_preview.png",
           "away_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074605911_ChatGPT_Image_8_jun_2026__18_47_35.png",
           "home_id": "22910077",
@@ -1439,8 +1439,8 @@
           "away": "C.D. Hergar Helmántica \"C\"",
           "home_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506471_PyYX_Hxe_400x400_removebg_preview.png",
           "away_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074606110_Hergar_escudo.jpeg",
-          "date": "2026-12-13",
-          "time": null,
+          "date": "2026-12-12",
+          "time": "14:00",
           "venue": "C.M. Vicente del Bosque de Cabrerizos 1.1",
           "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3702"
         },
@@ -1487,10 +1487,10 @@
           "away": "C.D. Salamanca Fútbol Femenino",
           "home_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506439_uqs2Q_fv_400x400_removebg_preview.png",
           "away_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074521386_CDSFF.png",
-          "date": "2026-12-13",
-          "time": null,
-          "venue": "C.M. Ángel Pérez Huerta 1.1",
-          "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3686"
+          "date": "2026-12-12",
+          "time": "11:00",
+          "venue": "C.M. Ángel Pérez Huerta 1.2",
+          "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3687"
         },
         {
           "home_goals": null,
@@ -1503,8 +1503,8 @@
           "away": "U.D. Santa Marta de Tormes \"D\"",
           "home_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506447_mCxjgD4a_400x400_removebg_preview.png",
           "away_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074501846_escudoUDSM__4___1_.png",
-          "date": "2026-12-13",
-          "time": null,
+          "date": "2026-12-12",
+          "time": "13:30",
           "venue": "C.M. Rosa Colorado 1.1",
           "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3695"
         },
@@ -1519,8 +1519,8 @@
           "away": "C.D. Ribert \"C\"",
           "home_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506443_300428253_460423162764223_2720510675581373489_n_removebg_preview.png",
           "away_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506443_300428253_460423162764223_2720510675581373489_n_removebg_preview.png",
-          "date": "2026-12-13",
-          "time": null,
+          "date": "2026-12-12",
+          "time": "12:00",
           "venue": "C.M. El Zurguén 1.1",
           "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3819"
         }
@@ -1972,5 +1972,5 @@
     }
   ],
   "source_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCompeticiones_Grupo?&cod_primaria=1000123&codequipo=22910498&codgrupo=24219190",
-  "updated_at": "2026-11-30T23:55:09+00:00"
+  "updated_at": "2026-12-03T20:03:58+00:00"
 }
