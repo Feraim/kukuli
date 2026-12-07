@@ -84,15 +84,15 @@
     },
     {
       "team": "Cabrerizos C.F. \"B\"",
-      "played": 9,
-      "won": 5,
+      "played": 10,
+      "won": 6,
       "drawn": 0,
       "lost": 4,
-      "gf": 55,
-      "ga": 41,
-      "points": 15,
+      "gf": 60,
+      "ga": 45,
+      "points": 18,
       "retired": false,
-      "gd": 14,
+      "gd": 15,
       "position": 6
     },
     {
@@ -136,15 +136,15 @@
     },
     {
       "team": "Ciudad Rodrigo C.F. \"C\"",
-      "played": 8,
+      "played": 9,
       "won": 2,
       "drawn": 0,
-      "lost": 6,
-      "gf": 14,
-      "ga": 48,
+      "lost": 7,
+      "gf": 18,
+      "ga": 53,
       "points": 6,
       "retired": false,
-      "gd": -34,
+      "gd": -35,
       "position": 10
     },
     {
@@ -201,10 +201,8 @@
     }
   ],
   "standings_source": "calculada",
-  "standings_incomplete_jornadas": [
-    7
-  ],
-  "pending": true,
+  "standings_incomplete_jornadas": [],
+  "pending": false,
   "jornadas": [
     {
       "number": 1,
@@ -973,8 +971,8 @@
           "away": "Cabrerizos C.F. \"B\"",
           "home_retired": false,
           "away_retired": false,
-          "home_goals": null,
-          "away_goals": null
+          "home_goals": 4,
+          "away_goals": 5
         },
         {
           "date": null,
@@ -1041,7 +1039,7 @@
           "away_goals": 0
         }
       ],
-      "complete": false
+      "complete": true
     },
     {
       "number": 8,
@@ -1972,5 +1970,5 @@
     }
   ],
   "source_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCompeticiones_Grupo?&cod_primaria=1000123&codequipo=22910498&codgrupo=24219190",
-  "updated_at": "2026-12-05T01:38:04+00:00"
+  "updated_at": "2026-12-07T01:49:08+00:00"
 }
