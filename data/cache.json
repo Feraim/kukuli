@@ -1574,10 +1574,10 @@
           "away": "Cabrerizos C.F. \"B\"",
           "home_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506447_mCxjgD4a_400x400_removebg_preview.png",
           "away_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506471_PyYX_Hxe_400x400_removebg_preview.png",
-          "date": "2026-12-20",
-          "time": null,
-          "venue": "C.M. Rosa Colorado 1.1",
-          "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3695"
+          "date": "2026-12-19",
+          "time": "12:00",
+          "venue": "C.M. Rosa Colorado 1.2",
+          "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3696"
         },
         {
           "home_goals": null,
@@ -1970,5 +1970,5 @@
     }
   ],
   "source_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCompeticiones_Grupo?&cod_primaria=1000123&codequipo=22910498&codgrupo=24219190",
-  "updated_at": "2026-12-08T00:19:04+00:00"
+  "updated_at": "2026-12-10T08:02:28+00:00"
 }
