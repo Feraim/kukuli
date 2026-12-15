@@ -1638,7 +1638,7 @@
           "away": "C.D. Jai Alai-Bolívar \"C\"",
           "home_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506443_300428253_460423162764223_2720510675581373489_n_removebg_preview.png",
           "away_crest": "https://rfcylf.filesnovanet.es/pnfg/pimg/Clubes/00100_0074506447_mCxjgD4a_400x400_removebg_preview.png",
-          "date": "2026-12-20",
+          "date": "2026-12-19",
           "time": "12:30",
           "venue": "C.M. El Zurguén 1.1",
           "venue_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCampos?cod_primaria=1000122&Codigo_Campo=3819"
@@ -2068,5 +2068,5 @@
     }
   ],
   "source_url": "https://www.rfcylf.es/pnfg/NPcd/NFG_VisCompeticiones_Grupo?&cod_primaria=1000123&codequipo=22910498&codgrupo=24219190",
-  "updated_at": "2026-12-14T08:57:54+00:00"
+  "updated_at": "2026-12-15T08:17:18+00:00"
 }
